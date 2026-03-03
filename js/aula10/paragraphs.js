@@ -1,0 +1,3 @@
+const paragraphs = [
+    "fada sada assa dasa gasa daga FADA SADA ASSA DASA GASA DAGA fada sada assa dasa gasa daga FADA SADA ASSA DASA GASA DAGA fada sada assa dasa gasa daga FADA SADA ASSA DASA GASA DAGA fada sada assa dasa gasa daga FADA SADA ASSA DASA GASA DAGA fada sada assa dasa gasa daga FADA SADA ASSA DASA GASA DAGA fada sada assa dasa gasa daga FADA SADA ASSA DASA GASA DAGA fada sada assa dasa gasa daga FADA SADA ASSA DASA GASA DAGA "
+];
